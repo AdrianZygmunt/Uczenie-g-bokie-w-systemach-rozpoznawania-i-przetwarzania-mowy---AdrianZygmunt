@@ -19,7 +19,7 @@ Wykorzystane narzędzia: Python, PyTorch (`nn.Embedding`, `nn.GRU`/`nn.LSTM`, `n
 
 **Pilotaż.** Trzy warianty (GRU 1 warstwa, LSTM 1 warstwa, GRU 2 warstwy) dostały te same pełne batche treningowe w tej samej kolejności, te same dane walidacyjne i te same ustawienia optymalizacji. Czas jednej aktualizacji zmierzono na 50 krokach: GRU 1 warstwa – 19,6 ms, LSTM 1 warstwa – 14,8 ms, GRU 2 warstwy – 40,1 ms. Przy budżecie ok. 180 s na najwolniejszy wariant wspólny limit wyniósł **3 000 aktualizacji**, a walidację wykonano po 750, 1 500, 2 250, 3 000 aktualizacjach.
 
-Kod: 
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-w-systemach-rozpoznawania-i-przetwarzania-mowy---AdrianZygmunt/tree/main/L7
 
 ## 3. Wyniki
 
