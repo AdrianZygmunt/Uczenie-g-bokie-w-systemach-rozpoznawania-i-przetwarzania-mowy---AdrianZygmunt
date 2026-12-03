@@ -42,7 +42,7 @@ Ziarna w próbach z losowaniem: **11, 22, 33** (przed każdą próbą `torch.man
 
 **papuGaPT2.** Model `flax-community/papuGaPT2` (GPT-2, tokeny BPE), użyty z obu krótkich początków, T = 1,0 i top-p = 0,9, ze wszystkimi trzema ziarnami (`transformers.set_seed`). Efektywne ustawienia: `do_sample=True`, `temperature=1.0`, `top_p=0.9`, `top_k=0`, `repetition_penalty=1.0`; `top_k=0` wyłącza filtr top-k, który biblioteka może stosować domyślnie (w przykładach z karty modelu `top_k = 50` ustawiono jawnie). Kontynuację (min. 60 nowych tokenów) obcięto do 150 znaków, żeby porównywać fragmenty o tej samej długości jak w Char-RNN. Początki podano bez zmian.
 
-Kod: ‹link do repozytorium / notatnika›
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-w-systemach-rozpoznawania-i-przetwarzania-mowy---AdrianZygmunt/tree/main/L8
 
 ## 3. Wyniki
 
