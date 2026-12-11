@@ -53,9 +53,6 @@ Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-w-systemach-rozpoznawania-
 
 ![alt text](macierz.png)
 
-&nbsp;
-
-
 **Tabela 4: Wyniki według części zbioru**
 
 | Część | Model | Trafienia | Accuracy | Macro-F1 |
@@ -101,8 +98,6 @@ Na 11 trudnych zdaniach oba modele trafiły po 7.
 | 28 | Zysk spadł o 12 procent, choć analitycy spodziewali się wzrostu. | domenowa | negatywny | negatywny ✓ | negatywny ✓ | ocena pośrednia |
 | 29 | Wyniki nie spełniły oczekiwań rynku. | domenowa | negatywny | negatywny ✓ | negatywny ✓ | negacja |
 | 30 | Zarząd chwali się rekordem, tymczasem płynność spółki wyraźnie się pogorszyła. | domenowa | negatywny | neutralny ✗ | negatywny ✓ | pochwała z krytyką |
-
-Plik `tabela_predykcji.csv` zawiera te same dane bez kolumny trudności.
 
 ## 4. Analiza i interpretacja
 
