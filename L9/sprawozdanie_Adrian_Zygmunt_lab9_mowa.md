@@ -21,7 +21,7 @@ Narzędzia: Python, Hugging Face Transformers, scikit-learn, pandas, matplotlib,
 
 **Metryki.** accuracy, macro-F1, `classification_report`, macierze pomyłek 3 × 3 (etykiety ręczne w wierszach, predykcje w kolumnach, ta sama kolejność klas).
 
-Kod: ‹link do repozytorium / notatnika›.
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-w-systemach-rozpoznawania-i-przetwarzania-mowy---AdrianZygmunt/tree/main/L9
 
 ## 3. Wyniki
 
