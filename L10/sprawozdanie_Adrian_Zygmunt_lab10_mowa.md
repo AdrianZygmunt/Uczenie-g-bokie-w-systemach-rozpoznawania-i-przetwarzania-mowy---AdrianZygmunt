@@ -24,7 +24,7 @@ Podział losowy (`seed = 0`): trening 922, walidacja 115, test 115. Słowniki zb
 
 **Metryki.** BLEU (sacreBLEU, `corpus_bleu`, jedna referencja), exact match oraz METEOR (NLTK, średnia po zdaniach). Do tłumaczeń spoza korpusu przygotowano 10 zdań z referencjami.
 
-Kod: ‹link do repozytorium / notatnika›
+Kod: https://github.com/AdrianZygmunt/Uczenie-g-bokie-w-systemach-rozpoznawania-i-przetwarzania-mowy---AdrianZygmunt/tree/main/L10
 
 ## 3. Wyniki
 
